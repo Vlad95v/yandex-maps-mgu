@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.6.24
+
 Fix: the source-frame preview row reused component id 113, which the main
 page's **CarPlay calibration** button owns. The HMI rejected the duplicate id
 and the app did not open. The preview row is id 114; a test now checks that
