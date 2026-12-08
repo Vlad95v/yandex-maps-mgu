@@ -357,7 +357,9 @@ async function main() {
         'wocCaptureFrame', 'wocFrameStatus', 'wocFrameNote', 'wocLogsFramePreview', 'wocLogsSave', 'wocLogsStatus', 'wocLogsQr', 'wocLogsUrl', 'wocLogsRow1',
         'wocLogsRow2', 'wocLogsRow3', 'wocLogsRow4', 'wocLogsRow5']);
     assert(/<component id="83" type="label" widget="LT_Label_1Graphic_Scalable">/.test(XML), 'the QR code is a graphic');
-    assert.strictEqual(APP_JSON.application.entryPoints.length, 1);    assert.deepStrictEqual(xmlIds('2').slice(1).filter(([id]) => id !== '113').map(([id]) => logsPage.components[id].rows[0].Text && logsPage.components[id].rows[0].Text.value)
+    const allComponentIds = ['1', '2', '3'].flatMap((cid) => xmlIds(cid).map(([id]) => id));
+    assert.strictEqual(new Set(allComponentIds).size, allComponentIds.length, 'component ids are unique across all three pages');
+    assert.strictEqual(APP_JSON.application.entryPoints.length, 1);    assert.deepStrictEqual(xmlIds('2').slice(1).filter(([id]) => id !== '114').map(([id]) => logsPage.components[id].rows[0].Text && logsPage.components[id].rows[0].Text.value)
         .slice(0, 7), ['Start capture', 'Capture: Unavailable', 'Capture full CarPlay frame', 'CarPlay frame: \u2014',
         'The frame is not scrubbed: the archive may contain the map, addresses, your location and route.',
         'Save logs', 'Saved logs: Connecting…']);
