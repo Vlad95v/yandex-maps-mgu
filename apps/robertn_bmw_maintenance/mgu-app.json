@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "robertn_bmw_maintenance",
+  "version": "0.1.0",
+  "tree": "package",
+  "modules": [
+    "src/bmw_maintenance.js",
+    "src/catalog.js",
+    "src/calc.js",
+    "src/format.js",
+    "src/model.js",
+    "src/storage.js",
+    "src/backup.js",
+    "src/maintenance.js",
+    "src/i18n.js",
+    "src/locales.js",
+    "src/ui_names.js"
+  ],
+  "sdk": [
+    "oap-sdk/src/core/OnlineApp.js",
+    "oap-sdk/src/logging/logging",
+    "oap-sdk/src/someip/someipBuilders"
+  ]
+}

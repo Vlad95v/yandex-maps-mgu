@@ -10,5 +10,9 @@
   "robertn_waze_cluster": {
     "title": "Zemljevidi na armaturi",
     "description": "Prikaže zemljevid CarPlay ali Android Auto na armaturi in po želji na HUD. Na podprtih avtomobilih se vklopi sam po namestitvi in ponovnem zagonu enote."
+  },
+  "robertn_bmw_maintenance": {
+    "title": "BMW Maintenance Manager",
+    "description": "Independent maintenance logbook for your BMW: maintenance catalog, configurable mileage and time intervals, service history, wear and condition measurements, tire sets, battery records and local JSON backup. Works offline without a cloud account."
   }
 }

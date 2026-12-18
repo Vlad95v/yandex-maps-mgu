@@ -1,0 +1,45 @@
+{
+  "name": "robertn_bmw_maintenance",
+  "version": "0.1.0",
+  "description": "Independent BMW maintenance manager for MGU (iDrive 7): maintenance catalog, configurable intervals, service history, condition and wear tracking, tire sets, battery records and local backup.",
+  "private": false,
+  "main": "javascript/runner.js",
+  "oapAppSettings": {
+    "maxDiskUsage": 10485760,
+    "cpuLimit": 50,
+    "memoryThresholdKB": 102400,
+    "priority": "PRIO_MEDIUM",
+    "visibility": "FOREGROUND",
+    "latencyClass": "FOREGROUND",
+    "loggingId": "BMWM",
+    "userLoginRequired": false,
+    "backgroundPriority": 150,
+    "someipManifest": "manifest.json"
+  },
+  "files": [
+    "config",
+    "rhmiData",
+    "package.json",
+    "npm-shrinkwrap.json",
+    "permissions.json",
+    "javascript",
+    "manifest.json",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "oap-sdk": "24.10.2"
+  },
+  "engines": {
+    "node": ">=8.7.0"
+  },
+  "keywords": [
+    "node",
+    "BMW",
+    "Online",
+    "maintenance"
+  ],
+  "author": "Independent",
+  "license": "GPL-3.0-or-later",
+  "mguLocalOnly": true
+}

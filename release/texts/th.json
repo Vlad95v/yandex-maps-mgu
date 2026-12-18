@@ -10,5 +10,9 @@
   "robertn_waze_cluster": {
     "title": "แผนที่บนหน้าปัด",
     "description": "แสดงแผนที่ CarPlay หรือ Android Auto บนหน้าปัด และบน HUD หากคุณเลือก ในรถที่รองรับ จะเปิดใช้งานเองหลังติดตั้งและรีสตาร์ทเฮดยูนิต"
+  },
+  "robertn_bmw_maintenance": {
+    "title": "BMW Maintenance Manager",
+    "description": "Independent maintenance logbook for your BMW: maintenance catalog, configurable mileage and time intervals, service history, wear and condition measurements, tire sets, battery records and local JSON backup. Works offline without a cloud account."
   }
 }

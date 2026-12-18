@@ -38,6 +38,18 @@ and temperatures, is a separate app.)*
 |---|---|
 | ![Before](docs/hud/hud-before-black-background.jpg) | ![After](docs/hud/hud-night.jpg) |
 
+## BMW Maintenance Manager
+
+An independent maintenance logbook for the BMW G30 LCI 530i on MGU: its own
+maintenance catalog, configurable mileage/time intervals, service visits and
+history, wear and condition measurements, tire sets, battery records, local
+mileage history and JSON backup/restore. It works offline and does not read
+BMW's native service history.
+
+Install **BMW Maintenance** from the same Store source. Features, backup
+procedure, build instructions, tests and known limitations:
+[BMW Maintenance Manager](apps/robertn_bmw_maintenance/README.md).
+
 ## For developers
 
 | Path | |
@@ -45,6 +57,7 @@ and temperatures, is a separate app.)*
 | [`native/cluster-render`](native/cluster-render) | the cluster renderer: one service that draws every app's layers on the instrument cluster and the HUD, on iDrive 7 and iDrive 8 |
 | [`native/waze-on-cluster`](native/waze-on-cluster) | the CarPlay map (Waze, Apple Maps or Google Maps), or Android Auto's, on the instrument cluster, drawn through cluster-render |
 | [`apps/robertn_waze_cluster`](apps/robertn_waze_cluster) | the iDrive app for it: where the map shows, the patches' status and buttons, Logs |
+| [`apps/robertn_bmw_maintenance`](apps/robertn_bmw_maintenance) | the independent maintenance manager app: catalog, history, intervals, tires, battery, backup |
 | [`release`](release) | builds and publishes the Store catalog |
 | `tools` | `oap_pack.js`, `oap_link.js`: pack the app |
 
