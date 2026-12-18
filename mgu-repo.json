@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "id": "robertn_bmw_maintenance",
+      "kind": "app",
+      "path": "apps/robertn_bmw_maintenance",
+      "build": "unit",
+      "mguHmi": ["ID7"],
+      "uninstallable": true
+    }
+  ]
+}
