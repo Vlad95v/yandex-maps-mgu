@@ -36,7 +36,7 @@
         "uuid": "d4a6e8f0-3c5d-6e7f-a081-234567890abc",
         "textId": "SID_BMW_MAINT_TITLE",
         "icon": "robertn_bmw_maintenance_icon.png",
-        "insertionStateId": 20980,
+        "insertionStateId": 20974,
         "insertionFocusId": 2,
         "insertionMode": "INSERT_BELOW",
         "insertionOrder": 0,
