@@ -161,6 +161,23 @@ jobs:
       - run: node apps/robertn_waze_cluster/tools/test_calibration.js
       - run: node apps/robertn_waze_cluster/tools/test_text_encoding.js
 
+  bmw-maintenance:
+    needs: changes
+    if: needs.changes.outputs.app == 'true'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22.12.0
+      - run: node apps/robertn_bmw_maintenance/tools/test_calc.js
+      - run: node apps/robertn_bmw_maintenance/tools/test_catalog.js
+      - run: node apps/robertn_bmw_maintenance/tools/test_store.js
+      - run: node apps/robertn_bmw_maintenance/tools/build.js
+      - run: node apps/robertn_bmw_maintenance/tools/test_page.js
+
   waze-on-cluster-x86:
     needs: changes
     if: needs.changes.outputs.waze-on-cluster == 'true'
@@ -232,8 +249,8 @@ jobs:
   # The one result: fails when a job failed or was cancelled; a job left out
   # for what the pull request changes passes.
   ci:
-    needs: [changes, cluster-render, cluster-render-x86, waze-on-cluster, waze-on-cluster-x86, release-a, release-b,
-            release]
+    needs: [changes, cluster-render, cluster-render-x86, waze-on-cluster, waze-on-cluster-x86, bmw-maintenance,
+            release-a, release-b, release]
     if: always()
     runs-on: ubuntu-24.04
     steps:

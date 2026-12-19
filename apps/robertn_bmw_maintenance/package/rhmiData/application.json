@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.3.0",
+  "application": {
+    "uuid": "9f6c0f2e-7d3b-4b1e-9a51-2f6e8c4d7a10",
+    "type": "OnlineApp",
+    "name": "robertn_bmw_maintenance",
+    "vendor": "Independent",
+    "version": "0.1.0",
+    "defaultLanguage": "en_GB",
+    "uiDescriptions": [
+      {
+        "applicationFilePath": "./uiDescriptions/ID7/application.xml",
+        "uiDescriptionFilePath": "./uiDescriptions/ID7/uiDescription.json",
+        "hmi": [
+          "ID7"
+        ]
+      }
+    ],
+    "stringBundleUuid": "b2e4c6d8-1a3b-4c5d-8e7f-901234567890",
+    "resourceBundleUuid": "c3f5d7e9-2b4c-5d6e-9f80-1234567890ab",
+    "variantGroups": [
+      {
+        "stringsPath": "./variantGroups/Common/texts",
+        "resourcesPath": "./variantGroups/Common/images",
+        "hmi": [
+          "ID7"
+        ],
+        "brands": [
+          "BMW"
+        ]
+      }
+    ],
+    "entryPoints": [
+      {
+        "name": "robertn_bmw_maintenance",
+        "uuid": "d4a6e8f0-3c5d-6e7f-a081-234567890abc",
+        "textId": "SID_BMW_MAINT_TITLE",
+        "icon": "robertn_bmw_maintenance_icon.png",
+        "insertionStateId": 20980,
+        "insertionFocusId": 2,
+        "insertionMode": "INSERT_BELOW",
+        "insertionOrder": 0,
+        "insertionPriority": 0,
+        "previewType": "NONE",
+        "bookmarkable": true,
+        "private": null,
+        "appearance": "DEFAULT",
+        "isGroupHeader": false,
+        "insertionGroup": 0
+      }
+    ]
+  }
+}

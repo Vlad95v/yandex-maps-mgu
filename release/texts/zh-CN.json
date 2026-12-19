@@ -10,5 +10,9 @@
   "robertn_waze_cluster": {
     "title": "地图仪表盘显示",
     "description": "在仪表盘上显示 CarPlay 或 Android Auto 地图，也可选择显示在 HUD 上。在支持的车辆上，安装并重启主机后自动开启。"
+  },
+  "robertn_bmw_maintenance": {
+    "title": "BMW Maintenance Manager",
+    "description": "Independent maintenance logbook for your BMW: maintenance catalog, configurable mileage and time intervals, service history, wear and condition measurements, tire sets, battery records and local JSON backup. Works offline without a cloud account."
   }
 }

@@ -10,5 +10,9 @@
   "robertn_waze_cluster": {
     "title": "Kart i instrumentpanelet",
     "description": "Viser CarPlay- eller Android Auto-kartet i instrumentpanelet og, om du vil, på HUD. På støttede biler slår det seg på av seg selv etter installering og omstart av hovedenheten."
+  },
+  "robertn_bmw_maintenance": {
+    "title": "BMW Maintenance Manager",
+    "description": "Independent maintenance logbook for your BMW: maintenance catalog, configurable mileage and time intervals, service history, wear and condition measurements, tire sets, battery records and local JSON backup. Works offline without a cloud account."
   }
 }

@@ -10,5 +10,9 @@
   "robertn_waze_cluster": {
     "title": "地図 メーター表示",
     "description": "CarPlay または Android Auto の地図をメーターに表示します。選べば HUD にも表示します。対応車両では、インストールしてヘッドユニットを再起動すると自動でオンになります。"
+  },
+  "robertn_bmw_maintenance": {
+    "title": "BMW Maintenance Manager",
+    "description": "Independent maintenance logbook for your BMW: maintenance catalog, configurable mileage and time intervals, service history, wear and condition measurements, tire sets, battery records and local JSON backup. Works offline without a cloud account."
   }
 }
