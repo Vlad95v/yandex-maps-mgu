@@ -14,9 +14,26 @@ const path = require('path');
 const MAIN_FILE = 'maintenance.json';
 const BACKUP_SUFFIX = '.bak';
 
+function mkdirp(dir) {
+    if (fs.existsSync(dir)) {
+        return;
+    }
+    const parent = path.dirname(dir);
+    if (parent && parent !== dir) {
+        mkdirp(parent);
+    }
+    try {
+        fs.mkdirSync(dir);
+    } catch (e) {
+        if (!fs.existsSync(dir)) {
+            throw e;
+        }
+    }
+}
+
 function isWritableDir(dir) {
     try {
-        fs.mkdirSync(dir, { recursive: true });
+        mkdirp(dir);
         const probe = path.join(dir, `.write-test-${process.pid}`);
         fs.writeFileSync(probe, 'ok');
         fs.unlinkSync(probe);
@@ -93,7 +110,7 @@ function resolveDataDir(explicit) {
         }
     }
     const fallback = path.join(os.tmpdir(), 'bmw_maintenance');
-    fs.mkdirSync(fallback, { recursive: true });
+    mkdirp(fallback);
     return fallback;
 }
 
@@ -105,7 +122,7 @@ class Storage {
         this.file = path.join(this.dataDir, this.fileName);
         this.backupFile = `${this.file}${BACKUP_SUFFIX}`;
         this.log = o.log || (() => {});
-        fs.mkdirSync(this.dataDir, { recursive: true });
+        mkdirp(this.dataDir);
     }
 
     exists() {
@@ -155,7 +172,7 @@ class Storage {
     save(state) {
         const json = `${JSON.stringify(state, null, 2)}\n`;
         const tmp = `${this.file}.tmp`;
-        fs.mkdirSync(this.dataDir, { recursive: true });
+        mkdirp(this.dataDir);
         if (fs.existsSync(this.file)) {
             try {
                 fs.copyFileSync(this.file, this.backupFile);

@@ -53,6 +53,7 @@ function xmlComponentIds(xml) {
     eq(NAMES.STATES.main, 'ST_OnlineApps_BmwMaintenance', 'main state name');
     ok(fs.existsSync(path.join(PKG, 'rhmiData', 'variantGroups', 'Common', 'images', 'robertn_bmw_maintenance_icon.png')), 'icon present');
     eq(APP_JSON.application.entryPoints[0].textId, 'SID_BMW_MAINT_TITLE', 'entry point title id');
+    eq(APP_JSON.application.entryPoints[0].insertionStateId, 20974, 'entry point inserted in the Online apps list');
     ['en_GB', 'en_US'].forEach((code) => {
         const t = JSON.parse(fs.readFileSync(path.join(PKG, 'rhmiData', 'variantGroups', 'Common', 'texts', `${code}.json`), 'utf8'));
         eq(t.SID_BMW_MAINT_TITLE, 'BMW Maintenance', `${code} RHMI text`);
