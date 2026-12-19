@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.1.1
+
 Fix the app tile not appearing in the MGU app list (entry point inserted at the
 standard Online apps state) and data-folder creation on the head unit's Node 8
 runtime.

@@ -1,6 +1,6 @@
 {
   "name": "robertn_bmw_maintenance",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Independent BMW maintenance manager for MGU (iDrive 7): maintenance catalog, configurable intervals, service history, condition and wear tracking, tire sets, battery records and local backup.",
   "private": false,
   "main": "javascript/runner.js",
